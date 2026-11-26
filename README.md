@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Ваш баннер -->
-<img src="./banner.jpg" width="100%" />
+<!-- Анимированный аниме-баннер -->
+<img src="./banner.gif" width="100%" />
 
 <h2>⚡ KEMONOAYURI // AI ENGINEER ⚡</h2>
 
