@@ -2,15 +2,17 @@
 
 <img src="./3edd25d5481b18bf4721bc03debc85f1.gif" width="100%" />
 
-<h3>kemonoayuri // 月読</h3>
+<br/>
+
+<h2>kemonoayuri &nbsp;//&nbsp; 月読</h2>
 
 <p>
-  <code>CyberSecurity</code> &nbsp;·&nbsp; <code>Software Development</code> &nbsp;·&nbsp; <code>EN / JP</code>
+  <code>CyberSecurity</code> &nbsp;·&nbsp; <code>Development</code> &nbsp;·&nbsp; <code>EN / JP</code>
 </p>
 
 <p>
-  <a href="https://t.me">Telegram</a> &nbsp;/&nbsp;
-  <a href="https://discord.com">Discord</a> &nbsp;/&nbsp;
+  <a href="https://t.me">Telegram</a> &nbsp;•&nbsp;
+  <a href="https://discord.com">Discord</a> &nbsp;•&nbsp;
   <a href="https://steamcommunity.com">Steam</a>
 </p>
 
@@ -18,22 +20,25 @@
 
 ---
 
-#### `01. about`
+### `01` &nbsp; Profile &nbsp;<sub>/ 概要</sub>
 
-Security researcher and developer. Focused on offensive security, reverse engineering, and building low-level automation tools.
+CyberSecurity specialist and software developer. Working with offensive security, reverse engineering, and custom automation tools.
 
-* **Focus:** Vulnerability research, binary exploitation, network analysis
-* **Environment:** Kali Linux, Arch, Windows
-* **Languages:** English, 日本語
+```text
+Role        ::  CyberSecurity & Software Dev
+Focus       ::  Vulnerability Analysis, Reverse Engineering, Network Security
+OS          ::  Kali Linux / Arch / Windows
+Languages   ::  English, 日本語
+```
 
 ---
 
-#### `02. stack`
+### `02` &nbsp; Stack &nbsp;<sub>/ 技術</sub>
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b>Security</b>
+      <p align="center"><b>SECURITY</b></p>
       <ul>
         <li>Web & Network Pentesting</li>
         <li>Reverse Engineering</li>
@@ -42,7 +47,7 @@ Security researcher and developer. Focused on offensive security, reverse engine
       </ul>
     </td>
     <td width="33%" valign="top">
-      <b>Code</b>
+      <p align="center"><b>CODE</b></p>
       <ul>
         <li>Python</li>
         <li>C / C++</li>
@@ -51,7 +56,7 @@ Security researcher and developer. Focused on offensive security, reverse engine
       </ul>
     </td>
     <td width="33%" valign="top">
-      <b>Tools</b>
+      <p align="center"><b>TOOLS</b></p>
       <ul>
         <li>Burp Suite / Wireshark</li>
         <li>Ghidra / IDA</li>
@@ -64,12 +69,12 @@ Security researcher and developer. Focused on offensive security, reverse engine
 
 ---
 
-#### `03. status`
+### `03` &nbsp; Current &nbsp;<sub>/ 現在</sub>
 
-* Studying exploit development and Linux internals.
-* Writing custom CLI utilities for recon and task automation.
-* Open to CTF teams and security research.
+* Developing low-level CLI utilities and security scripts.
+* Practicing exploit development and Linux internals.
+* Open to CTF teams and joint dev projects.
 
 <div align="right">
-  <sub><i>システム稼働中 — Night City / Tsukuyomi</i></sub>
+  <sub>システム稼働中 &nbsp;//&nbsp; Night City · Tsukuyomi</sub>
 </div>
