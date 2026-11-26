@@ -75,6 +75,10 @@ Languages   ::  English, 日本語
 * Studying exploit development, neural networks, and Linux internals.
 * Open to CTF teams and joint dev projects.
 
+<br/>
+
 <div align="right">
+  <img src="https://komarev.com" alt="views" />
+  <br/>
   <sub>システム稼働中 &nbsp;//&nbsp; Night City · Tsukuyomi</sub>
 </div>
