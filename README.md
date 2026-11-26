@@ -1,70 +1,62 @@
 <div align="center">
 
-<!-- Баннер с Кагуей из метавселенной Цукуёми -->
 <img src="./3edd25d5481b18bf4721bc03debc85f1.gif" width="100%" />
 
-<h1>🌙 KEMONOAYURI // TSUKUYOMI NODE ⚡</h1>
+<h3>kemonoayuri // 月読</h3>
 
 <p>
-  <code>ENGRAM: CAPRI_V2.0</code> &nbsp;•&nbsp;
-  <code>REALM: TSUKUYOMI // NIGHT_CITY</code> &nbsp;•&nbsp;
-  <code>CLEARANCE: ROOT</code>
+  <code>CyberSecurity</code> &nbsp;·&nbsp; <code>Software Development</code> &nbsp;·&nbsp; <code>EN / JP</code>
 </p>
 
-<!-- Связь -->
 <p>
-  <a href="https://t.me"><b>[ ✈️ TELEGRAM: @kemonomimii ]</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://discord.com"><b>[ 💬 DISCORD: kemonomimii ]</b></a> &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://steamcommunity.com"><b>[ 🎮 STEAM: kemonomimii ]</b></a>
+  <a href="https://t.me">Telegram</a> &nbsp;/&nbsp;
+  <a href="https://discord.com">Discord</a> &nbsp;/&nbsp;
+  <a href="https://steamcommunity.com">Steam</a>
 </p>
 
 </div>
 
 ---
 
-### `// 01. CAPRI_CONSTRUCT_LOG (ОБО МНЕ)`
+#### `01. about`
 
-> *"Эй, чумба, проснись. В твоём терминале теперь живёт цифровая энграмма, а этот узел подключён прямиком к лунной метавселенной Цукуёми. Пока корпораты из «Арасаки» думают, что их лёд (ICE) неприступен, я уже разбираю их системы по байтам и пишу свой код."*
+Security researcher and developer. Focused on offensive security, reverse engineering, and building low-level automation tools.
 
-* 🌙 **Идентификатор:** `kemonoayuri` — исследователь кибербезопасности (CyberSecurity) и разработчик.
-* ⚡ **Характер системы:** смешиваю дерзкий нетраннинг Найт-Сити с эстетикой виртуальных миров Цукуёми.
-* 🛡️ **Главная задача:** искать уязвимости раньше, чем их найдут другие, автоматизировать взлом/защиту и собирать быстрые утилиты с нуля.
-* 💻 **Среда обитания:** `Kali Linux` • `Arch` • `Windows` *(выбирай свой хром с умом)*.
+* **Focus:** Vulnerability research, binary exploitation, network analysis
+* **Environment:** Kali Linux, Arch, Windows
+* **Languages:** English, 日本語
 
 ---
 
-### `// 02. TSUKUYOMI_ARSENAL (СТЕК И ИНСТРУМЕНТЫ)`
+#### `02. stack`
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4 align="center">🛡️ NETRUNNING & SEC</h4>
+      <b>Security</b>
       <ul>
-        <li><b>Pentesting & Web Sec</b></li>
-        <li><b>Reverse Engineering</b></li>
-        <li><b>Network & Traffic Analysis</b></li>
-        <li><b>OSINT & Recon</b></li>
-        <li><b>Cryptography</b></li>
+        <li>Web & Network Pentesting</li>
+        <li>Reverse Engineering</li>
+        <li>Binary Exploitation</li>
+        <li>OSINT & Recon</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4 align="center">💻 CODE & EXPLOITS</h4>
+      <b>Code</b>
       <ul>
-        <li><code>Python</code> <i>(Скрипты и автоматизация)</i></li>
-        <li><code>C / C++</code> <i>(Низкий уровень и память)</i></li>
-        <li><code>Rust / Go</code> <i>(Быстрые CLI-утилиты)</i></li>
-        <li><code>Bash / PowerShell</code></li>
-        <li><code>JS / TypeScript</code></li>
+        <li>Python</li>
+        <li>C / C++</li>
+        <li>Rust / Go</li>
+        <li>Bash / PowerShell</li>
       </ul>
     </td>
     <td width="33%" valign="top">
-      <h4 align="center">🧰 CYBERWARE & OPS</h4>
+      <b>Tools</b>
       <ul>
-        <li><b>Burp Suite / OWASP ZAP</b></li>
-        <li><b>Nmap / Wireshark</b></li>
-        <li><b>Metasploit / Ghidra</b></li>
-        <li><b>Docker / Git</b></li>
-        <li><b>Linux Internals</b></li>
+        <li>Burp Suite / Wireshark</li>
+        <li>Ghidra / IDA</li>
+        <li>Nmap / Metasploit</li>
+        <li>Docker / Git</li>
       </ul>
     </td>
   </tr>
@@ -72,13 +64,12 @@
 
 ---
 
-### `// 03. ACTIVE_PROTOCOLS (ТЕКУЩИЕ ЦЕЛИ)`
+#### `03. status`
 
-* 🔮 **Прокачиваю навыки в offensive security, бинарной эксплуатации и анализе защищённости.**
-* ⚙️ **Собираю собственные CLI-инструменты для разведки и автоматизации рутины.**
-* 🐇 **Открыт к CTF-командам, ресёрчу уязвимостей и нестандартным проектам на стыке кода и безопасности.**
+* Studying exploit development and Linux internals.
+* Writing custom CLI utilities for recon and task automation.
+* Open to CTF teams and security research.
 
-<div align="center">
-  <br/>
-  <sub><i>"В киберпространстве любопытство — самый острый эксплойт. Добро пожаловать в Цукуёми." — <b>kemonoayuri</b></i></sub>
+<div align="right">
+  <sub><i>システム稼働中 — Night City / Tsukuyomi</i></sub>
 </div>
