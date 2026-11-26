@@ -7,7 +7,7 @@
 <h2>kemonoayuri &nbsp;//&nbsp; 月読</h2>
 
 <p>
-  <code>CyberSecurity</code> &nbsp;·&nbsp; <code>Development</code> &nbsp;·&nbsp; <code>EN / JP</code>
+  <code>CyberSecurity</code> &nbsp;·&nbsp; <code>AI Engineering</code> &nbsp;·&nbsp; <code>Development</code> &nbsp;·&nbsp; <code>EN / JP</code>
 </p>
 
 <p>
@@ -22,11 +22,11 @@
 
 ### `01` &nbsp; Profile &nbsp;<sub>/ 概要</sub>
 
-CyberSecurity specialist and software developer. Working with offensive security, reverse engineering, and custom automation tools.
+CyberSecurity specialist, AI Engineer, and software developer. Working at the intersection of offensive security, machine learning, and system automation.
 
 ```text
-Role        ::  CyberSecurity & Software Dev
-Focus       ::  Vulnerability Analysis, Reverse Engineering, Network Security
+Role        ::  CyberSecurity / AI Engineer / Developer
+Focus       ::  Vulnerability Analysis, ML & Neural Networks, Reverse Engineering
 OS          ::  Kali Linux / Arch / Windows
 Languages   ::  English, 日本語
 ```
@@ -47,9 +47,9 @@ Languages   ::  English, 日本語
       </ul>
     </td>
     <td width="33%" valign="top">
-      <p align="center"><b>CODE</b></p>
+      <p align="center"><b>AI & CODE</b></p>
       <ul>
-        <li>Python</li>
+        <li>Python (PyTorch / ML)</li>
         <li>C / C++</li>
         <li>Rust / Go</li>
         <li>Bash / PowerShell</li>
@@ -71,8 +71,8 @@ Languages   ::  English, 日本語
 
 ### `03` &nbsp; Current &nbsp;<sub>/ 現在</sub>
 
-* Developing low-level CLI utilities and security scripts.
-* Practicing exploit development and Linux internals.
+* Building AI-driven security tools and low-level CLI utilities.
+* Studying exploit development, ML models, and Linux internals.
 * Open to CTF teams and joint dev projects.
 
 <div align="right">
