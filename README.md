@@ -49,9 +49,9 @@ Languages   ::  English, 日本語
     <td width="33%" valign="top">
       <p align="center"><b>AI & CODE</b></p>
       <ul>
-        <li>Python (PyTorch / ML)</li>
-        <li>C / C++</li>
-        <li>Rust / Go</li>
+        <li>Python / C / C++ / Rust</li>
+        <li>PyTorch / Hugging Face</li>
+        <li>LLM Agents / CUDA / ONNX</li>
         <li>Bash / PowerShell</li>
       </ul>
     </td>
@@ -72,7 +72,7 @@ Languages   ::  English, 日本語
 ### `03` &nbsp; Current &nbsp;<sub>/ 現在</sub>
 
 * Building AI-driven security tools and low-level CLI utilities.
-* Studying exploit development, ML models, and Linux internals.
+* Studying exploit development, neural networks, and Linux internals.
 * Open to CTF teams and joint dev projects.
 
 <div align="right">
