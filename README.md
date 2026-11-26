@@ -27,6 +27,7 @@ CyberSecurity specialist, AI Engineer, and software developer. Working at the in
 ```text
 Role        ::  CyberSecurity / AI Engineer / Developer
 Focus       ::  Vulnerability Analysis, ML & Neural Networks, Reverse Engineering
+Location    ::  Nishinomiya, Japan (西宮市)
 OS          ::  Kali Linux / Arch / Windows
 Languages   ::  English, 日本語
 ```
@@ -75,10 +76,6 @@ Languages   ::  English, 日本語
 * Studying exploit development, neural networks, and Linux internals.
 * Open to CTF teams and joint dev projects.
 
-<br/>
-
 <div align="right">
-  <img src="https://komarev.com" alt="views" />
-  <br/>
-  <sub>システム稼働中 &nbsp;//&nbsp; Night City · Tsukuyomi</sub>
+  <sub>システム稼働中 &nbsp;//&nbsp; 西宮 · Tsukuyomi</sub>
 </div>
